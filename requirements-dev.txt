@@ -1,0 +1,5 @@
+# Development dependencies for the unit-tests CI job.
+# The plugin itself runs on the Python standard library only.
+# ruff is pinned to a floor that understands the ruff.toml rule selection.
+hypothesis>=6.100
+ruff>=0.6

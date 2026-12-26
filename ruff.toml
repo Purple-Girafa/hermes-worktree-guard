@@ -1,0 +1,6 @@
+# Ruff configuration for the repository.
+# The default rule set of recent ruff releases is broad; this selection keeps
+# the important checks (errors, pyflakes, warnings, bugbear, simplify) without
+# requiring stylistic rewrites of existing code.
+[lint]
+select = ["E4", "E7", "E9", "F", "W", "B", "SIM"]

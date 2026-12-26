@@ -1,0 +1,9 @@
+name: git-worktree-guard
+version: "2.0.7"
+description: "Create clean per-session Git worktrees and optionally block direct edits to primary checkouts."
+author: Purple Girafa
+license: Apache-2.0
+provides_tools:
+  - git_worktree_start
+provides_hooks:
+  - pre_tool_call
